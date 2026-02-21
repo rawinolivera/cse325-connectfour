@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "YtTe3YxUARY=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\olito\\Desktop\\CSE325\\ConnectFour\\cse325-connectfour\\ConnectFour\\ConnectFour.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\olito\\.nuget\\packages\\microsoft.aspnetcore.app.internal.assets\\10.0.3\\microsoft.aspnetcore.app.internal.assets.10.0.3.nupkg.sha512"
+  ],
+  "logs": []
+}
